@@ -1,0 +1,2121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>خدمة شباب كنيسة أبي سيفين</title>
+    <meta name="description" content="خدمة شباب كنيسة أبي سيفين - موقع تفاعلي للاسئلة الدينية والترفيهية والكروية والرياضية مع نظام نقاط ومنافسات يومية">
+    <meta name="keywords" content="كنيسة أبي سيفين, شباب, اسئلة دينية, اسئلة ترفيهية, مسابقات, نقاط, خدمة شباب">
+    <meta name="author" content="كنيسة أبي سيفين">
+    <meta property="og:title" content="خدمة شباب كنيسة أبي سيفين">
+    <meta property="og:description" content="موقع تفاعلي للاسئلة الدينية والترفيهية والكروية والرياضية مع نظام نقاط ومنافسات يومية">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://z-cdn-media.chatglm.cn/files/ddcac9ab-8c41-4dc0-852f-3587f8364c74_59.png?auth_key=1791134917-7536ec683e30405f888ea59ff45a0e12-0-643b596ff390982836db0201c3e9ff96">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #5a67d8;
+        }
+
+        .logo h1 {
+            color: #5a67d8;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .points {
+            background: #ffd700;
+            color: #333;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .auth-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            background: #5a67d8;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            -webkit-appearance: none;
+        }
+
+        .btn:hover {
+            background: #4c51bf;
+            transform: translateY(-2px);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: #e2e8f0;
+            color: #5a67d8;
+        }
+
+        .btn-secondary:hover {
+            background: #cbd5e0;
+        }
+
+        .btn-tasks {
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            color: white;
+            margin-bottom: 20px;
+            font-size: 18px;
+            padding: 15px 30px;
+        }
+
+        .btn-tasks:hover {
+            background: linear-gradient(45deg, #ff5252, #ff9f43);
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 30px;
+        }
+
+        .content-area {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h2 {
+            color: #5a67d8;
+            margin-bottom: 15px;
+            font-size: 22px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .question-card {
+            background: #f7fafc;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-right: 5px solid #5a67d8;
+        }
+
+        .question-card h3 {
+            color: #4a5568;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+
+        .option {
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        .option:hover {
+            border-color: #5a67d8;
+            background: #ebf4ff;
+        }
+
+        .option.correct {
+            background: #c6f6d5;
+            border-color: #38a169;
+            animation: correctAnswer 0.5s ease;
+        }
+
+        .option.incorrect {
+            background: #fed7d7;
+            border-color: #e53e3e;
+            animation: incorrectAnswer 0.5s ease;
+        }
+
+        @keyframes correctAnswer {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes incorrectAnswer {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            50% { transform: translateX(5px); }
+            75% { transform: translateX(-5px); }
+            100% { transform: translateX(0); }
+        }
+
+        .feedback {
+            margin-top: 15px;
+            padding: 12px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 500;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .feedback.correct {
+            background: #c6f6d5;
+            color: #2f855a;
+        }
+
+        .feedback.incorrect {
+            background: #fed7d7;
+            color: #c53030;
+        }
+
+        .leaderboard {
+            max-height: 400px;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .leaderboard::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .leaderboard::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        .leaderboard::-webkit-scrollbar-thumb {
+            background: #5a67d8;
+            border-radius: 10px;
+        }
+
+        .leaderboard-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+            border-bottom: 1px solid #e2e8f0;
+            transition: background 0.3s ease;
+        }
+
+        .leaderboard-item:hover {
+            background: #f7fafc;
+        }
+
+        .leaderboard-item:last-child {
+            border-bottom: none;
+        }
+
+        .rank {
+            width: 30px;
+            height: 30px;
+            background: #5a67d8;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+        }
+
+        .rank.gold {
+            background: #ffd700;
+            color: #333;
+        }
+
+        .rank.silver {
+            background: #c0c0c0;
+            color: #333;
+        }
+
+        .rank.bronze {
+            background: #cd7f32;
+            color: white;
+        }
+
+        .user-name {
+            flex-grow: 1;
+            margin-right: 15px;
+        }
+
+        .user-points {
+            font-weight: 700;
+            color: #5a67d8;
+        }
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .category {
+            background: #f7fafc;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .category:hover {
+            border-color: #5a67d8;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .category.active {
+            border-color: #5a67d8;
+            background: #ebf4ff;
+        }
+
+        .category-icon {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #5a67d8;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            max-width: 600px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            animation: modalFadeIn 0.3s ease;
+        }
+
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .modal-header h2 {
+            color: #5a67d8;
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #718096;
+            transition: color 0.3s ease;
+            -webkit-appearance: none;
+        }
+
+        .close-btn:hover {
+            color: #4a5568;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #4a5568;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: #5a67d8;
+            box-shadow: 0 0 0 3px rgba(90, 103, 216, 0.1);
+        }
+
+        .admin-panel {
+            display: none;
+        }
+
+        .admin-tabs {
+            display: flex;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #e2e8f0;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .admin-tab {
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: 500;
+            color: #718096;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .admin-tab:hover {
+            color: #5a67d8;
+        }
+
+        .admin-tab.active {
+            color: #5a67d8;
+            border-bottom-color: #5a67d8;
+        }
+
+        .admin-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .admin-content.active {
+            display: block;
+        }
+
+        .user-list {
+            max-height: 400px;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .user-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+            border-bottom: 1px solid #e2e8f0;
+            transition: background 0.3s ease;
+        }
+
+        .user-item:hover {
+            background: #f7fafc;
+        }
+
+        .user-status {
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .status-active {
+            background: #c6f6d5;
+            color: #2f855a;
+        }
+
+        .status-inactive {
+            background: #fed7d7;
+            color: #c53030;
+        }
+
+        .question-form {
+            display: grid;
+            gap: 15px;
+        }
+
+        .daily-tasks {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .task {
+            background: #ebf4ff;
+            color: #5a67d8;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .task:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .task.completed {
+            background: #c6f6d5;
+            color: #2f855a;
+        }
+
+        .task-progress {
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: #718096;
+        }
+
+        .empty-state i {
+            font-size: 48px;
+            margin-bottom: 15px;
+            color: #cbd5e0;
+        }
+
+        .competition-banner {
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: 700;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); }
+            50% { box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3); }
+            100% { box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); }
+        }
+
+        .competition-banner i {
+            font-size: 24px;
+            margin-left: 10px;
+        }
+
+        .search-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .search-section h2 {
+            color: #5a67d8;
+            margin-bottom: 15px;
+        }
+
+        .search-section p {
+            color: #4a5568;
+            margin-bottom: 15px;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 10px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #e2e8f0;
+            border-radius: 25px;
+            font-size: 16px;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: #5a67d8;
+        }
+
+        .search-btn {
+            background: #5a67d8;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+        }
+
+        .search-btn:hover {
+            background: #4c51bf;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            color: #5a67d8;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            color: #4a5568;
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            color: #718096;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .tasks-modal-content {
+            text-align: center;
+        }
+
+        .tasks-modal-content h2 {
+            color: #5a67d8;
+            margin-bottom: 20px;
+        }
+
+        .task-item {
+            background: #f7fafc;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .task-item:hover {
+            background: #ebf4ff;
+            transform: translateY(-2px);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .task-item.completed {
+            background: #c6f6d5;
+        }
+
+        .task-icon {
+            font-size: 24px;
+            color: #5a67d8;
+        }
+
+        .task-info {
+            flex-grow: 1;
+            text-align: right;
+            margin-right: 15px;
+        }
+
+        .task-title {
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+
+        .task-progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #e2e8f0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .task-progress-fill {
+            height: 100%;
+            background: #5a67d8;
+            transition: width 0.5s ease;
+        }
+
+        .task-percentage {
+            font-size: 14px;
+            color: #718096;
+            margin-top: 5px;
+        }
+
+        .welcome-section {
+            text-align: center;
+            padding: 40px;
+            color: #4a5568;
+        }
+
+        .welcome-section i {
+            font-size: 64px;
+            color: #5a67d8;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .welcome-section h2 {
+            color: #5a67d8;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .welcome-section p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .new-questions-banner {
+            background: linear-gradient(45deg, #48bb78, #38a169);
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 16px;
+            font-weight: 600;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            animation: slideIn 0.5s ease;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(-20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .new-questions-banner i {
+            margin-left: 8px;
+        }
+
+        @media (max-width: 992px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .categories {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .categories {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .options {
+                grid-template-columns: 1fr;
+            }
+            
+            .search-box {
+                flex-direction: column;
+            }
+            
+            .search-btn {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .content-area, .card {
+                padding: 15px;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="https://z-cdn-media.chatglm.cn/files/ddcac9ab-8c41-4dc0-852f-3587f8364c74_59.png?auth_key=1791134917-7536ec683e30405f888ea59ff45a0e12-0-643b596ff390982836db0201c3e9ff96" alt="كنيسة أبي سيفين">
+                <h1>خدمة شباب كنيسة أبي سيفين</h1>
+            </div>
+            
+            <div class="user-info" id="userInfo">
+                <div class="points" id="userPoints" style="display: none;">
+                    <i class="fas fa-star"></i>
+                    <span id="pointsValue">0</span> نقطة
+                </div>
+                
+                <div class="auth-buttons" id="authButtons">
+                    <button class="btn btn-secondary" onclick="showLoginModal()">
+                        <i class="fas fa-sign-in-alt"></i> تسجيل الدخول
+                    </button>
+                    <button class="btn" onclick="showRegisterModal()">
+                        <i class="fas fa-user-plus"></i> حساب جديد
+                    </button>
+                </div>
+                
+                <div class="auth-buttons" id="userButtons" style="display: none;">
+                    <button class="btn btn-secondary" onclick="showProfile()">
+                        <i class="fas fa-user"></i> ملفي
+                    </button>
+                    <button class="btn" onclick="logout()">
+                        <i class="fas fa-sign-out-alt"></i> خروج
+                    </button>
+                </div>
+            </div>
+        </header>
+        
+        <div class="search-section">
+            <h2>مرحباً بك في خدمة شباب كنيسة أبي سيفين</h2>
+            <p>اكتشف عالم من الأسئلة الدينية والترفيهية والكروية والرياضية</p>
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="ابحث عن أسئلة أو مواضيع...">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i> بحث
+                </button>
+            </div>
+        </div>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-church"></i>
+                </div>
+                <h3>أسئلة دينية</h3>
+                <p>أسئلة متنوعة في العقيدة والتاريخ الكنسي والطقس والكتاب المقدس</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <h3>أسئلة ترفيهية</h3>
+                <p>أسئلة إيموجي وعامة متنوعة لتحدي معلوماتك</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-futbol"></i>
+                </div>
+                <h3>أسئلة كروية</h3>
+                <p>أسئلة متنوعة في كرة القدم من حول العالم</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-calculator"></i>
+                </div>
+                <h3>أسئلة رياضية</h3>
+                <p>تمارين متنوعة في الجمع والطرح والضرب والقسمة</p>
+            </div>
+        </div>
+        
+        <div class="main-content">
+            <div class="content-area">
+                <div id="userDashboard">
+                    <button class="btn btn-tasks" onclick="showTasksModal()">
+                        <i class="fas fa-tasks"></i> مهام يومية
+                    </button>
+                    
+                    <div class="competition-banner">
+                        <i class="fas fa-trophy"></i>
+                        تحدى اليوم: اجمع 100 نقطة واحصل على جائزة خاصة!
+                    </div>
+                    
+                    <div class="daily-tasks" id="dailyTasks">
+                        <div class="task">
+                            <i class="fas fa-church"></i>
+                            دينية: <span class="task-progress">0/25</span>
+                        </div>
+                        <div class="task">
+                            <i class="fas fa-gamepad"></i>
+                            ترفيهية: <span class="task-progress">0/25</span>
+                        </div>
+                        <div class="task">
+                            <i class="fas fa-futbol"></i>
+                            كروية: <span class="task-progress">0/25</span>
+                        </div>
+                        <div class="task">
+                            <i class="fas fa-calculator"></i>
+                            رياضية: <span class="task-progress">0/25</span>
+                        </div>
+                    </div>
+                    
+                    <div id="welcomeSection" class="welcome-section">
+                        <i class="fas fa-hand-point-up"></i>
+                        <h2>ابدأ مغامرتك الآن</h2>
+                        <p>اضغط على زر "مهام يومية" لتبدأ حل الأسئلة وتحصل على النقاط</p>
+                        <p>كل إجابة صحيحة تكسبك 10 نقاط</p>
+                        <p>جمع 100 نقطة اليوم واحصل على جائزة خاصة!</p>
+                        <p><strong>أسئلة جديدة كل يوم!</strong></p>
+                    </div>
+                    
+                    <div id="questionsArea" style="display: none;">
+                        <div class="new-questions-banner">
+                            <i class="fas fa-sparkles"></i>
+                            أسئلة جديدة ومتنوعة اليوم!
+                        </div>
+                        
+                        <button class="btn btn-secondary" onclick="backToWelcome()">
+                            <i class="fas fa-arrow-right"></i> العودة للرئيسية
+                        </button>
+                        
+                        <div class="categories">
+                            <div class="category active" onclick="selectCategory('religious')">
+                                <div class="category-icon"><i class="fas fa-church"></i></div>
+                                <div>أسئلة دينية</div>
+                            </div>
+                            <div class="category" onclick="selectCategory('entertainment')">
+                                <div class="category-icon"><i class="fas fa-gamepad"></i></div>
+                                <div>أسئلة ترفيهية</div>
+                            </div>
+                            <div class="category" onclick="selectCategory('sports')">
+                                <div class="category-icon"><i class="fas fa-futbol"></i></div>
+                                <div>أسئلة كروية</div>
+                            </div>
+                            <div class="category" onclick="selectCategory('math')">
+                                <div class="category-icon"><i class="fas fa-calculator"></i></div>
+                                <div>أسئلة رياضية</div>
+                            </div>
+                        </div>
+                        
+                        <div id="questionsContainer">
+                            <!-- Questions will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="adminPanel" class="admin-panel">
+                    <div class="admin-tabs">
+                        <div class="admin-tab active" onclick="showAdminTab('users')">المستخدمين</div>
+                        <div class="admin-tab" onclick="showAdminTab('leaderboard')">المتصدرين</div>
+                        <div class="admin-tab" onclick="showAdminTab('questions')">الأسئلة</div>
+                        <div class="admin-tab" onclick="showAdminTab('reports')">التقارير</div>
+                        <div class="admin-tab" onclick="showAdminTab('admins')">المشرفين</div>
+                    </div>
+                    
+                    <div id="usersTab" class="admin-content active">
+                        <h2>قائمة المستخدمين</h2>
+                        <div class="user-list" id="userList">
+                            <!-- Users will be loaded here -->
+                        </div>
+                    </div>
+                    
+                    <div id="leaderboardTab" class="admin-content">
+                        <h2>لوحة المتصدرين</h2>
+                        <div class="leaderboard" id="adminLeaderboard">
+                            <!-- Leaderboard will be loaded here -->
+                        </div>
+                    </div>
+                    
+                    <div id="questionsTab" class="admin-content">
+                        <h2>إدارة الأسئلة</h2>
+                        <div style="margin-bottom: 20px;">
+                            <button class="btn" onclick="generateNewQuestions()">
+                                <i class="fas fa-refresh"></i> توليد أسئلة جديدة
+                            </button>
+                        </div>
+                        <form class="question-form" onsubmit="addQuestion(event)">
+                            <div class="form-group">
+                                <label>التصنيف</label>
+                                <select class="form-control" id="questionCategory">
+                                    <option value="religious">أسئلة دينية</option>
+                                    <option value="entertainment">أسئلة ترفيهية</option>
+                                    <option value="sports">أسئلة كروية</option>
+                                    <option value="math">أسئلة رياضية</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>السؤال</label>
+                                <input type="text" class="form-control" id="questionText" placeholder="اكتب السؤال هنا" required>
+                            </div>
+                            <div class="form-group">
+                                <label>الإجابة الصحيحة</label>
+                                <input type="text" class="form-control" id="correctAnswer" placeholder="الإجابة الصحيحة" required>
+                            </div>
+                            <div class="form-group">
+                                <label>الإجابات الخاطئة (مفصولة بفاصلة)</label>
+                                <input type="text" class="form-control" id="wrongAnswers" placeholder="إجابة خاطئة 1, إجابة خاطئة 2, إجابة خاطئة 3" required>
+                            </div>
+                            <button type="submit" class="btn">
+                                <i class="fas fa-plus"></i> إضافة السؤال
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <div id="reportsTab" class="admin-content">
+                        <h2>تقارير النشاط</h2>
+                        <div class="empty-state">
+                            <i class="fas fa-chart-bar"></i>
+                            <p>سيتم عرض التقارير هنا قريباً</p>
+                        </div>
+                    </div>
+                    
+                    <div id="adminsTab" class="admin-content">
+                        <h2>إدارة المشرفين</h2>
+                        <div class="user-list" id="adminsList">
+                            <!-- Admins will be loaded here -->
+                        </div>
+                        <button class="btn" onclick="showAddAdminModal()">
+                            <i class="fas fa-user-plus"></i> إضافة مشرف جديد
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar">
+                <div class="card">
+                    <h2><i class="fas fa-trophy"></i> لوحة المتصدرين</h2>
+                    <div class="leaderboard" id="leaderboard">
+                        <!-- Leaderboard will be loaded here -->
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h2><i class="fas fa-tasks"></i> مهام اليوم</h2>
+                    <div id="todayTasks">
+                        <div class="task">
+                            <i class="fas fa-church"></i>
+                            أكمل 25 سؤال ديني
+                        </div>
+                        <div class="task">
+                            <i class="fas fa-gamepad"></i>
+                            أكمل 25 سؤال ترفيهي
+                        </div>
+                        <div class="task">
+                            <i class="fas fa-futbol"></i>
+                            أكمل 25 سؤال كروي
+                        </div>
+                        <div class="task">
+                            <i class="fas fa-calculator"></i>
+                            أكمل 25 سؤال رياضي
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h2><i class="fas fa-bell"></i> الإشعارات</h2>
+                    <div id="notifications">
+                        <div class="empty-state">
+                            <i class="fas fa-bell-slash"></i>
+                            <p>لا توجد إشعارات جديدة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>تسجيل الدخول</h2>
+                <button class="close-btn" onclick="closeModal('loginModal')">&times;</button>
+            </div>
+            <form onsubmit="login(event)">
+                <div class="form-group">
+                    <label>البريد الإلكتروني</label>
+                    <input type="email" class="form-control" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label>كلمة المرور</label>
+                    <input type="password" class="form-control" id="loginPassword" required>
+                </div>
+                <button type="submit" class="btn">
+                    <i class="fas fa-sign-in-alt"></i> دخول
+                </button>
+                <div style="text-align: center; margin-top: 15px;">
+                    <a href="#" onclick="showAdminLogin(); return false;">دخول المشرف</a>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>إنشاء حساب جديد</h2>
+                <button class="close-btn" onclick="closeModal('registerModal')">&times;</button>
+            </div>
+            <form onsubmit="register(event)">
+                <div class="form-group">
+                    <label>الاسم الكامل</label>
+                    <input type="text" class="form-control" id="registerName" required>
+                </div>
+                <div class="form-group">
+                    <label>البريد الإلكتروني</label>
+                    <input type="email" class="form-control" id="registerEmail" required>
+                </div>
+                <div class="form-group">
+                    <label>رقم الهاتف</label>
+                    <input type="tel" class="form-control" id="registerPhone" required>
+                </div>
+                <div class="form-group">
+                    <label>كلمة المرور</label>
+                    <input type="password" class="form-control" id="registerPassword" required>
+                </div>
+                <button type="submit" class="btn">
+                    <i class="fas fa-user-plus"></i> إنشاء الحساب
+                </button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Admin Login Modal -->
+    <div id="adminLoginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>دخول المشرف</h2>
+                <button class="close-btn" onclick="closeModal('adminLoginModal')">&times;</button>
+            </div>
+            <form onsubmit="adminLogin(event)">
+                <div class="form-group">
+                    <label>اسم المستخدم</label>
+                    <input type="text" class="form-control" id="adminUsername" required>
+                </div>
+                <div class="form-group">
+                    <label>كلمة المرور</label>
+                    <input type="password" class="form-control" id="adminPassword" required>
+                </div>
+                <button type="submit" class="btn">
+                    <i class="fas fa-sign-in-alt"></i> دخول
+                </button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Add Admin Modal -->
+    <div id="addAdminModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>إضافة مشرف جديد</h2>
+                <button class="close-btn" onclick="closeModal('addAdminModal')">&times;</button>
+            </div>
+            <form onsubmit="addAdmin(event)">
+                <div class="form-group">
+                    <label>اسم المستخدم</label>
+                    <input type="text" class="form-control" id="newAdminUsername" required>
+                </div>
+                <div class="form-group">
+                    <label>كلمة المرور</label>
+                    <input type="password" class="form-control" id="newAdminPassword" required>
+                </div>
+                <button type="submit" class="btn">
+                    <i class="fas fa-user-plus"></i> إضافة المشرف
+                </button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Tasks Modal -->
+    <div id="tasksModal" class="modal">
+        <div class="modal-content tasks-modal-content">
+            <div class="modal-header">
+                <h2>مهام اليوم</h2>
+                <button class="close-btn" onclick="closeModal('tasksModal')">&times;</button>
+            </div>
+            <div id="tasksList">
+                <!-- Tasks will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Sample data
+        const users = [];
+        const admins = [
+            { username: 'بنس', password: '132005' }
+        ];
+        
+        // Question templates for generating new questions
+        const religiousTemplates = [
+            {
+                pattern: "من هو {person} في الكتاب المقدس؟",
+                people: ["النبي موسى", "النبي داود", "النبي سليمان", "القديس بطرس", "القديس بولس", "القديس يوحنا", "القديس مرقس", "القديس لوقا", "القديس متى", "القديس يعقوب"],
+                answers: ["قائد شعب إسرائيل", "ملك إسرائيل", "حكيم إسرائيل", "رسول المسيح", "رسول الأمم", "تلميذ المسيح", "كاتب الإنجيل", "كاتب الإنجيل", "كاتب الإنجيل", "أخو الرب"]
+            },
+            {
+                pattern: "ما هو اسم {place} المذكور في الكتاب المقدس؟",
+                places: ["الجبل الذي نزلت عليه الوصايا", "النهر الذي تعمد فيه يوحنا", "البحر الذي شقه موسى", "المدينة التي ولد فيها المسيح", "البستان الذي صلى فيه المسيح", "الجزيرة التي نفي إليها يوحنا"],
+                answers: ["جبل سيناء", "نهر الأردن", "البحر الأحمر", "بيت لحم", "جثسيماني", "جزيرة بطمس"]
+            },
+            {
+                pattern: "كم عدد {item} في العهد {testament}؟",
+                items: ["أسفار العهد القديم", "أسفار العهد الجديد", "تلاميذ المسيح", "وصايا الله", "أيام الخلق"],
+                testaments: ["القديم", "الجديد"],
+                answers: ["39", "27", "12", "10", "6"]
+            }
+        ];
+        
+        const entertainmentTemplates = [
+            {
+                pattern: "ما هي emoji {emotion}؟",
+                emotions: ["السعادة", "الحزن", "الضحك", "الغضب", "الحب", "النوم", "المفاجأة", "المرض", "الخوف", "الجوع"],
+                emojis: ["😊", "😢", "😂", "😠", "❤️", "😴", "😲", "🤒", "😱", "🍔"]
+            },
+            {
+                pattern: "ما هي emoji {thing}؟",
+                things: ["الشمس", "القمر", "النجمة", "المطر", "الثلج", "النار", "الماء", "الريح", "القوس", "القوس قزح"],
+                emojis: ["☀️", "🌙", "⭐", "🌧️", "❄️", "🔥", "💧", "💨", "🏹", "🌈"]
+            },
+            {
+                pattern: "ما هي emoji {animal}؟",
+                animals: ["القط", "الكلب", "الأسد", "الفيل", "القرد", "العصفور", "السمكة", "الفراشة", "النحلة", "الدجاجة"],
+                emojis: ["🐱", "🐶", "🦁", "🐘", "🐵", "🐦", "🐠", "🦋", "🐝", "🐔"]
+            }
+        ];
+        
+        const sportsTemplates = [
+            {
+                pattern: "كم عدد لاعبي {sport} في الملعب؟",
+                sports: ["كرة القدم", "كرة السلة", "كرة اليد", "كرة الطائرة", "البيسبول"],
+                answers: ["22", "10", "14", "12", "18"]
+            },
+            {
+                pattern: "ما هي مدة مباراة {sport}؟",
+                sports: ["كرة القدم", "كرة السلة", "كرة الطائرة", "التنس", "كرة الماء"],
+                answers: ["90 دقيقة", "48 دقيقة", "60 دقيقة", "3 مجموعات", "4 أرباع"]
+            },
+            {
+                pattern: "من هو أفضل لاعب في {league} موسم {year}؟",
+                leagues: ["الدوري الإنجليزي", "الدوري الإسباني", "الدوري الإيطالي", "الدوري الألماني", "الدوري الفرنسي"],
+                years: ["2022", "2023", "2021", "2020"],
+                answers: ["محمد صلاح", "كريستيانو رونالدو", "ليونيل ميسي", "روبرت ليفاندوفسكي", "كيليان مبابي"]
+            }
+        ];
+        
+        const mathTemplates = [
+            {
+                pattern: "ما هي نتيجة {num1} {operation} {num2}؟",
+                operations: ["+", "-", "×", "÷"],
+                generate: function() {
+                    const op = this.operations[Math.floor(Math.random() * this.operations.length)];
+                    let num1, num2, answer;
+                    
+                    switch(op) {
+                        case "+":
+                            num1 = Math.floor(Math.random() * 50) + 1;
+                            num2 = Math.floor(Math.random() * 50) + 1;
+                            answer = num1 + num2;
+                            break;
+                        case "-":
+                            num1 = Math.floor(Math.random() * 50) + 20;
+                            num2 = Math.floor(Math.random() * 20) + 1;
+                            answer = num1 - num2;
+                            break;
+                        case "×":
+                            num1 = Math.floor(Math.random() * 12) + 1;
+                            num2 = Math.floor(Math.random() * 12) + 1;
+                            answer = num1 * num2;
+                            break;
+                        case "÷":
+                            num2 = Math.floor(Math.random() * 10) + 1;
+                            answer = Math.floor(Math.random() * 10) + 1;
+                            num1 = num2 * answer;
+                            break;
+                    }
+                    
+                    return {
+                        question: `ما هي نتيجة ${num1} ${op} ${num2}؟`,
+                        answer: answer.toString(),
+                        wrong: generateWrongAnswers(answer, 3)
+                    };
+                }
+            }
+        ];
+        
+        // Generate wrong answers
+        function generateWrongAnswers(correct, count) {
+            const wrong = [];
+            while (wrong.length < count) {
+                let diff = Math.floor(Math.random() * 10) + 1;
+                let wrongAnswer;
+                
+                if (Math.random() > 0.5) {
+                    wrongAnswer = correct + diff;
+                } else {
+                    wrongAnswer = correct - diff;
+                }
+                
+                if (wrongAnswer !== correct && !wrong.includes(wrongAnswer.toString()) && wrongAnswer > 0) {
+                    wrong.push(wrongAnswer.toString());
+                }
+            }
+            return wrong;
+        }
+        
+        // Generate questions based on templates
+        function generateQuestions(category, count) {
+            const questions = [];
+            let templates;
+            
+            switch(category) {
+                case 'religious':
+                    templates = religiousTemplates;
+                    break;
+                case 'entertainment':
+                    templates = entertainmentTemplates;
+                    break;
+                case 'sports':
+                    templates = sportsTemplates;
+                    break;
+                case 'math':
+                    templates = mathTemplates;
+                    break;
+            }
+            
+            for (let i = 0; i < count; i++) {
+                const template = templates[Math.floor(Math.random() * templates.length)];
+                let question, correct, wrong;
+                
+                if (category === 'math') {
+                    const result = template.generate();
+                    question = result.question;
+                    correct = result.answer;
+                    wrong = result.wrong;
+                } else {
+                    // Fill in the template
+                    question = template.pattern;
+                    correct = template.answers[Math.floor(Math.random() * template.answers.length)];
+                    
+                    // Generate wrong answers
+                    wrong = [];
+                    while (wrong.length < 3) {
+                        const randomAnswer = template.answers[Math.floor(Math.random() * template.answers.length)];
+                        if (randomAnswer !== correct && !wrong.includes(randomAnswer)) {
+                            wrong.push(randomAnswer);
+                        }
+                    }
+                }
+                
+                questions.push({
+                    id: i + 1,
+                    text: question,
+                    correct: correct,
+                    wrong: wrong
+                });
+            }
+            
+            return questions;
+        }
+        
+        // Initialize questions
+        let questions = {
+            religious: [],
+            entertainment: [],
+            sports: [],
+            math: []
+        };
+        
+        let currentUser = null;
+        let isAdmin = false;
+        let currentCategory = 'religious';
+        let currentQuestionIndex = 0;
+        let dailyProgress = {
+            religious: 0,
+            entertainment: 0,
+            sports: 0,
+            math: 0
+        };
+        
+        // Initialize the app
+        function init() {
+            checkAuthStatus();
+            checkDailyReset();
+            generateDailyQuestions();
+            loadLeaderboard();
+            loadDailyTasks();
+        }
+        
+        // Check authentication status
+        function checkAuthStatus() {
+            const savedUser = localStorage.getItem('currentUser');
+            if (savedUser) {
+                try {
+                    currentUser = JSON.parse(savedUser);
+                    showUserDashboard();
+                } catch (e) {
+                    console.error('Error parsing user data:', e);
+                    localStorage.removeItem('currentUser');
+                }
+            }
+        }
+        
+        // Check if daily reset is needed
+        function checkDailyReset() {
+            const lastReset = localStorage.getItem('lastDailyReset');
+            const today = new Date().toDateString();
+            
+            if (lastReset !== today) {
+                // Reset daily progress
+                dailyProgress = {
+                    religious: 0,
+                    entertainment: 0,
+                    sports: 0,
+                    math: 0
+                };
+                localStorage.setItem('dailyProgress', JSON.stringify(dailyProgress));
+                localStorage.setItem('lastDailyReset', today);
+                loadDailyTasks();
+                
+                // Generate new questions
+                generateDailyQuestions();
+            }
+        }
+        
+        // Generate daily questions
+        function generateDailyQuestions() {
+            questions = {
+                religious: generateQuestions('religious', 25),
+                entertainment: generateQuestions('entertainment', 25),
+                sports: generateQuestions('sports', 25),
+                math: generateQuestions('math', 25)
+            };
+            
+            // Save to localStorage
+            localStorage.setItem('dailyQuestions', JSON.stringify(questions));
+        }
+        
+        // Load daily questions
+        function loadDailyQuestions() {
+            const savedQuestions = localStorage.getItem('dailyQuestions');
+            if (savedQuestions) {
+                try {
+                    questions = JSON.parse(savedQuestions);
+                } catch (e) {
+                    console.error('Error parsing questions data:', e);
+                    generateDailyQuestions();
+                }
+            } else {
+                generateDailyQuestions();
+            }
+        }
+        
+        // Show user dashboard
+        function showUserDashboard() {
+            document.getElementById('userInfo').style.display = 'flex';
+            document.getElementById('userPoints').style.display = 'flex';
+            document.getElementById('authButtons').style.display = 'none';
+            document.getElementById('userButtons').style.display = 'flex';
+            document.getElementById('adminPanel').style.display = 'none';
+            document.getElementById('userDashboard').style.display = 'block';
+            
+            document.getElementById('pointsValue').textContent = currentUser.points;
+        }
+        
+        // Show admin panel
+        function showAdminPanel() {
+            document.getElementById('userInfo').style.display = 'flex';
+            document.getElementById('userPoints').style.display = 'none';
+            document.getElementById('authButtons').style.display = 'none';
+            document.getElementById('userButtons').style.display = 'flex';
+            document.getElementById('userDashboard').style.display = 'none';
+            document.getElementById('adminPanel').style.display = 'block';
+            
+            loadUserList();
+            loadAdminLeaderboard();
+            loadAdminsList();
+        }
+        
+        // Load leaderboard
+        function loadLeaderboard() {
+            const leaderboard = document.getElementById('leaderboard');
+            leaderboard.innerHTML = '';
+            
+            // Sort users by points
+            const sortedUsers = [...users].sort((a, b) => b.points - a.points);
+            
+            if (sortedUsers.length === 0) {
+                leaderboard.innerHTML = '<div class="empty-state"><i class="fas fa-trophy"></i><p>لا يوجد متسابقون بعد</p></div>';
+                return;
+            }
+            
+            sortedUsers.forEach((user, index) => {
+                const item = document.createElement('div');
+                item.className = 'leaderboard-item';
+                
+                let rankClass = '';
+                if (index === 0) rankClass = 'gold';
+                else if (index === 1) rankClass = 'silver';
+                else if (index === 2) rankClass = 'bronze';
+                
+                item.innerHTML = `
+                    <div class="rank ${rankClass}">${index + 1}</div>
+                    <div class="user-name">${user.name}</div>
+                    <div class="user-points">${user.points} نقطة</div>
+                `;
+                
+                leaderboard.appendChild(item);
+            });
+        }
+        
+        // Load admin leaderboard
+        function loadAdminLeaderboard() {
+            const adminLeaderboard = document.getElementById('adminLeaderboard');
+            adminLeaderboard.innerHTML = '';
+            
+            // Sort users by points
+            const sortedUsers = [...users].sort((a, b) => b.points - a.points);
+            
+            if (sortedUsers.length === 0) {
+                adminLeaderboard.innerHTML = '<div class="empty-state"><i class="fas fa-trophy"></i><p>لا يوجد متسابقون بعد</p></div>';
+                return;
+            }
+            
+            sortedUsers.forEach((user, index) => {
+                const item = document.createElement('div');
+                item.className = 'leaderboard-item';
+                
+                let rankClass = '';
+                if (index === 0) rankClass = 'gold';
+                else if (index === 1) rankClass = 'silver';
+                else if (index === 2) rankClass = 'bronze';
+                
+                item.innerHTML = `
+                    <div class="rank ${rankClass}">${index + 1}</div>
+                    <div class="user-name">${user.name}</div>
+                    <div class="user-points">${user.points} نقطة</div>
+                `;
+                
+                adminLeaderboard.appendChild(item);
+            });
+        }
+        
+        // Load daily tasks
+        function loadDailyTasks() {
+            const tasks = document.getElementById('dailyTasks');
+            const todayTasks = document.getElementById('todayTasks');
+            
+            // Load progress from localStorage
+            const savedProgress = localStorage.getItem('dailyProgress');
+            if (savedProgress) {
+                try {
+                    dailyProgress = JSON.parse(savedProgress);
+                } catch (e) {
+                    console.error('Error parsing progress data:', e);
+                }
+            }
+            
+            // Update task progress
+            const taskElements = tasks.querySelectorAll('.task');
+            if (taskElements.length > 0) {
+                taskElements[0].querySelector('.task-progress').textContent = `${dailyProgress.religious}/25`;
+                taskElements[1].querySelector('.task-progress').textContent = `${dailyProgress.entertainment}/25`;
+                taskElements[2].querySelector('.task-progress').textContent = `${dailyProgress.sports}/25`;
+                taskElements[3].querySelector('.task-progress').textContent = `${dailyProgress.math}/25`;
+                
+                // Check if tasks are completed
+                taskElements[0].classList.toggle('completed', dailyProgress.religious >= 25);
+                taskElements[1].classList.toggle('completed', dailyProgress.entertainment >= 25);
+                taskElements[2].classList.toggle('completed', dailyProgress.sports >= 25);
+                taskElements[3].classList.toggle('completed', dailyProgress.math >= 25);
+            }
+        }
+        
+        // Load user list for admin
+        function loadUserList() {
+            const userList = document.getElementById('userList');
+            userList.innerHTML = '';
+            
+            if (users.length === 0) {
+                userList.innerHTML = '<div class="empty-state"><i class="fas fa-users"></i><p>لا يوجد مستخدمون مسجلون</p></div>';
+                return;
+            }
+            
+            users.forEach(user => {
+                const item = document.createElement('div');
+                item.className = 'user-item';
+                
+                const statusClass = user.active ? 'status-active' : 'status-inactive';
+                const statusText = user.active ? 'نشط' : 'غير نشط';
+                
+                item.innerHTML = `
+                    <div>
+                        <div class="user-name">${user.name}</div>
+                        <div>${user.email}</div>
+                    </div>
+                    <div>
+                        <span class="user-status ${statusClass}">${statusText}</span>
+                        <span>${user.points} نقطة</span>
+                    </div>
+                `;
+                
+                userList.appendChild(item);
+            });
+        }
+        
+        // Load admins list
+        function loadAdminsList() {
+            const adminsList = document.getElementById('adminsList');
+            adminsList.innerHTML = '';
+            
+            admins.forEach(admin => {
+                const item = document.createElement('div');
+                item.className = 'user-item';
+                
+                item.innerHTML = `
+                    <div>
+                        <div class="user-name">${admin.username}</div>
+                    </div>
+                    <div>
+                        <span class="user-status status-active">نشط</span>
+                    </div>
+                `;
+                
+                adminsList.appendChild(item);
+            });
+        }
+        
+        // Show tasks modal
+        function showTasksModal() {
+            const tasksList = document.getElementById('tasksList');
+            tasksList.innerHTML = '';
+            
+            const tasks = [
+                { icon: 'fas fa-church', title: 'أسئلة دينية', category: 'religious', progress: dailyProgress.religious, total: 25 },
+                { icon: 'fas fa-gamepad', title: 'أسئلة ترفيهية', category: 'entertainment', progress: dailyProgress.entertainment, total: 25 },
+                { icon: 'fas fa-futbol', title: 'أسئلة كروية', category: 'sports', progress: dailyProgress.sports, total: 25 },
+                { icon: 'fas fa-calculator', title: 'أسئلة رياضية', category: 'math', progress: dailyProgress.math, total: 25 }
+            ];
+            
+            tasks.forEach(task => {
+                const percentage = Math.round((task.progress / task.total) * 100);
+                const isCompleted = task.progress >= task.total;
+                
+                const taskItem = document.createElement('div');
+                taskItem.className = `task-item ${isCompleted ? 'completed' : ''}`;
+                taskItem.onclick = () => selectTask(task.category);
+                
+                taskItem.innerHTML = `
+                    <div class="task-icon">
+                        <i class="${task.icon}"></i>
+                    </div>
+                    <div class="task-info">
+                        <div class="task-title">${task.title}</div>
+                        <div class="task-progress-bar">
+                            <div class="task-progress-fill" style="width: ${percentage}%"></div>
+                        </div>
+                        <div class="task-percentage">${task.progress}/${task.total} (${percentage}%)</div>
+                    </div>
+                `;
+                
+                tasksList.appendChild(taskItem);
+            });
+            
+            document.getElementById('tasksModal').style.display = 'flex';
+        }
+        
+        // Select task and show questions
+        function selectTask(category) {
+            closeModal('tasksModal');
+            document.getElementById('welcomeSection').style.display = 'none';
+            document.getElementById('questionsArea').style.display = 'block';
+            
+            currentCategory = category;
+            currentQuestionIndex = 0;
+            
+            // Update active category
+            document.querySelectorAll('.category').forEach(cat => {
+                cat.classList.remove('active');
+            });
+            
+            const categoryMap = {
+                'religious': 0,
+                'entertainment': 1,
+                'sports': 2,
+                'math': 3
+            };
+            
+            document.querySelectorAll('.category')[categoryMap[category]].classList.add('active');
+            
+            loadQuestions();
+        }
+        
+        // Back to welcome section
+        function backToWelcome() {
+            document.getElementById('welcomeSection').style.display = 'block';
+            document.getElementById('questionsArea').style.display = 'none';
+        }
+        
+        // Select category
+        function selectCategory(category) {
+            currentCategory = category;
+            currentQuestionIndex = 0;
+            
+            // Update active category
+            document.querySelectorAll('.category').forEach(cat => {
+                cat.classList.remove('active');
+            });
+            
+            // Find the clicked category element
+            const categoryElements = document.querySelectorAll('.category');
+            categoryElements.forEach(el => {
+                if (el.textContent.includes(getCategoryName(category))) {
+                    el.classList.add('active');
+                }
+            });
+            
+            // Load questions for the selected category
+            loadQuestions();
+        }
+        
+        // Get category name in Arabic
+        function getCategoryName(category) {
+            const names = {
+                'religious': 'أسئلة دينية',
+                'entertainment': 'أسئلة ترفيهية',
+                'sports': 'أسئلة كروية',
+                'math': 'أسئلة رياضية'
+            };
+            return names[category] || category;
+        }
+        
+        // Load questions
+        function loadQuestions() {
+            const container = document.getElementById('questionsContainer');
+            container.innerHTML = '';
+            
+            const categoryQuestions = questions[currentCategory];
+            if (categoryQuestions && categoryQuestions.length > 0) {
+                const question = categoryQuestions[currentQuestionIndex];
+                const questionCard = document.createElement('div');
+                questionCard.className = 'question-card';
+                
+                // Shuffle options
+                const options = [question.correct, ...question.wrong];
+                shuffleArray(options);
+                
+                let optionsHTML = '';
+                options.forEach(option => {
+                    const isCorrect = option === question.correct;
+                    optionsHTML += `<div class="option" onclick="checkAnswer(this, ${isCorrect})">${option}</div>`;
+                });
+                
+                questionCard.innerHTML = `
+                    <h3>${question.text}</h3>
+                    <div class="options">${optionsHTML}</div>
+                    <div class="feedback" id="feedback" style="display: none;"></div>
+                `;
+                
+                container.appendChild(questionCard);
+            } else {
+                container.innerHTML = '<div class="empty-state"><i class="fas fa-question-circle"></i><p>لا توجد أسئلة في هذا التصنيف</p></div>';
+            }
+        }
+        
+        // Check answer
+        function checkAnswer(element, isCorrect) {
+            // Disable all options
+            document.querySelectorAll('.option').forEach(opt => {
+                opt.style.pointerEvents = 'none';
+            });
+            
+            // Show correct/incorrect styling
+            if (isCorrect) {
+                element.classList.add('correct');
+                showFeedback('أحسنت! إجابة صحيحة', 'correct');
+                
+                // Update points
+                if (currentUser) {
+                    currentUser.points += 10;
+                    document.getElementById('pointsValue').textContent = currentUser.points;
+                    localStorage.setItem('currentUser', JSON.stringify(currentUser));
+                    
+                    // Update user in array
+                    const userIndex = users.findIndex(u => u.id === currentUser.id);
+                    if (userIndex !== -1) {
+                        users[userIndex].points = currentUser.points;
+                    }
+                    
+                    // Update daily progress
+                    dailyProgress[currentCategory]++;
+                    localStorage.setItem('dailyProgress', JSON.stringify(dailyProgress));
+                    loadDailyTasks();
+                    
+                    // Reload leaderboard
+                    loadLeaderboard();
+                }
+            } else {
+                element.classList.add('incorrect');
+                showFeedback('للأسف! إجابة خاطئة', 'incorrect');
+            }
+            
+            // Show correct answer
+            document.querySelectorAll('.option').forEach(opt => {
+                if (opt.textContent === questions[currentCategory][currentQuestionIndex].correct) {
+                    opt.classList.add('correct');
+                }
+            });
+            
+            // Move to next question after delay
+            setTimeout(() => {
+                currentQuestionIndex++;
+                if (currentQuestionIndex < questions[currentCategory].length) {
+                    loadQuestions();
+                } else {
+                    // Reset to first question
+                    currentQuestionIndex = 0;
+                    loadQuestions();
+                }
+            }, 2000);
+        }
+        
+        // Show feedback
+        function showFeedback(message, type) {
+            const feedback = document.getElementById('feedback');
+            feedback.textContent = message;
+            feedback.className = `feedback ${type}`;
+            feedback.style.display = 'block';
+        }
+        
+        // Shuffle array
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+        }
+        
+        // Generate new questions (admin function)
+        function generateNewQuestions() {
+            generateDailyQuestions();
+            alert('تم توليد أسئلة جديدة بنجاح!');
+        }
+        
+        // Show login modal
+        function showLoginModal() {
+            document.getElementById('loginModal').style.display = 'flex';
+        }
+        
+        // Show register modal
+        function showRegisterModal() {
+            document.getElementById('registerModal').style.display = 'flex';
+        }
+        
+        // Show admin login
+        function showAdminLogin() {
+            closeModal('loginModal');
+            document.getElementById('adminLoginModal').style.display = 'flex';
+        }
+        
+        // Show add admin modal
+        function showAddAdminModal() {
+            document.getElementById('addAdminModal').style.display = 'flex';
+        }
+        
+        // Close modal
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+        
+        // Login
+        function login(event) {
+            event.preventDefault();
+            
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+            
+            // Find user
+            const user = users.find(u => u.email === email);
+            
+            if (user) {
+                currentUser = user;
+                localStorage.setItem('currentUser', JSON.stringify(currentUser));
+                showUserDashboard();
+                closeModal('loginModal');
+            } else {
+                alert('البريد الإلكتروني أو كلمة المرور غير صحيحة');
+            }
+        }
+        
+        // Register
+        function register(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('registerName').value;
+            const email = document.getElementById('registerEmail').value;
+            const phone = document.getElementById('registerPhone').value;
+            const password = document.getElementById('registerPassword').value;
+            
+            // Check if email already exists
+            if (users.find(u => u.email === email)) {
+                alert('هذا البريد الإلكتروني مسجل بالفعل');
+                return;
+            }
+            
+            // Create new user
+            const newUser = {
+                id: users.length + 1,
+                name,
+                email,
+                phone,
+                points: 0,
+                active: true
+            };
+            
+            users.push(newUser);
+            currentUser = newUser;
+            localStorage.setItem('currentUser', JSON.stringify(currentUser));
+            
+            showUserDashboard();
+            closeModal('registerModal');
+            loadLeaderboard();
+        }
+        
+        // Admin login
+        function adminLogin(event) {
+            event.preventDefault();
+            
+            const username = document.getElementById('adminUsername').value;
+            const password = document.getElementById('adminPassword').value;
+            
+            // Find admin
+            const admin = admins.find(a => a.username === username && a.password === password);
+            
+            if (admin) {
+                isAdmin = true;
+                showAdminPanel();
+                closeModal('adminLoginModal');
+            } else {
+                alert('اسم المستخدم أو كلمة المرور غير صحيحة');
+            }
+        }
+        
+        // Add admin
+        function addAdmin(event) {
+            event.preventDefault();
+            
+            const username = document.getElementById('newAdminUsername').value;
+            const password = document.getElementById('newAdminPassword').value;
+            
+            // Check if username already exists
+            if (admins.find(a => a.username === username)) {
+                alert('اسم المستخدم هذا مسجل بالفعل');
+                return;
+            }
+            
+            // Add new admin
+            admins.push({ username, password });
+            loadAdminsList();
+            closeModal('addAdminModal');
+            alert('تمت إضافة المشرف بنجاح!');
+        }
+        
+        // Add question
+        function addQuestion(event) {
+            event.preventDefault();
+            
+            const category = document.getElementById('questionCategory').value;
+            const text = document.getElementById('questionText').value;
+            const correct = document.getElementById('correctAnswer').value;
+            const wrong = document.getElementById('wrongAnswers').value.split(',').map(w => w.trim());
+            
+            // Create new question
+            const newQuestion = {
+                id: questions[category].length + 1,
+                text,
+                correct,
+                wrong
+            };
+            
+            questions[category].push(newQuestion);
+            
+            // Save to localStorage
+            localStorage.setItem('dailyQuestions', JSON.stringify(questions));
+            
+            // Reset form
+            event.target.reset();
+            
+            alert('تمت إضافة السؤال بنجاح!');
+        }
+        
+        // Logout
+        function logout() {
+            currentUser = null;
+            isAdmin = false;
+            localStorage.removeItem('currentUser');
+            
+            document.getElementById('userInfo').style.display = 'flex';
+            document.getElementById('userPoints').style.display = 'none';
+            document.getElementById('authButtons').style.display = 'flex';
+            document.getElementById('userButtons').style.display = 'none';
+            document.getElementById('userDashboard').style.display = 'none';
+            document.getElementById('adminPanel').style.display = 'none';
+        }
+        
+        // Show profile
+        function showProfile() {
+            alert(`الاسم: ${currentUser.name}\nالبريد: ${currentUser.email}\nالهاتف: ${currentUser.phone}\nالنقاط: ${currentUser.points}`);
+        }
+        
+        // Show admin tab
+        function showAdminTab(tabName) {
+            // Update active tab
+            document.querySelectorAll('.admin-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            // Show content
+            document.querySelectorAll('.admin-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            document.getElementById(`${tabName}Tab`).classList.add('active');
+        }
+        
+        // Initialize app when page loads
+        document.addEventListener('DOMContentLoaded', init);
+        
+        // Close modals when clicking outside
+        window.addEventListener('click', function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
